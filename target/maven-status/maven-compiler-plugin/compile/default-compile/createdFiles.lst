@@ -1,0 +1,8 @@
+ENTITY/Product.class
+DAO/ProductDAO.class
+com/mycompany/mavenproject2/resources/JakartaEE10Resource.class
+servlets/MiniShopServFull.class
+EJB/MiniShopEJB.class
+com/mycompany/mavenproject2/JakartaRestConfiguration.class
+EJB/MiniShopFull.class
+DAO/ProductDAOImpl.class
